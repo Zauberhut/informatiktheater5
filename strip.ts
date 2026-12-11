@@ -28,7 +28,7 @@ namespace informatiktheater {
     }
 
     /** The internal power supply of the board can deliver about this current. */
-    const INTERNAL_CURRENT_BUDGET_MA = 800;
+    const INTERNAL_CURRENT_BUDGET_MA = 700;
     const MAX_CURRENT_PER_CHANNEL_MA = 20;
     const QUIESCENT_CURRENT_PER_LED_UA = 300;
     const BYTES_PER_PIXEL = 3;
