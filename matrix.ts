@@ -185,6 +185,84 @@ namespace informatiktheater {
         [0, 960, 960, 960, 960, 960, 960, 960, 960, 960, 384, 0, 0, 960, 960, 0], // Exclamation
     ];
 
+
+/** Pixels in color 2, same format as "icons". */
+    const iconColor2: number[][] = [
+        [0, 0, 0, 0, 3120, 4680, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // LaughingSmiley
+        [0, 0, 0, 0, 3120, 3120, 3120, 0, 0, 0, 0, 0, 0, 0, 0, 0], // SmilingSmiley
+        [0, 0, 0, 0, 3120, 3120, 3120, 0, 0, 0, 0, 0, 0, 0, 0, 0], // FlatSmiley
+        [0, 0, 0, 1056, 2064, 3120, 3120, 0, 0, 0, 0, 0, 0, 0, 0, 0], // WorriedSmiley
+        [0, 0, 0, 0, 3120, 3120, 3120, 2064, 0, 0, 0, 0, 0, 0, 0, 0], // SadSmiley
+        [0, 15420, 16962, 33153, 32769, 32769, 32769, 16386, 8196, 4104, 2064, 1056, 576, 384, 0, 0], // BigHeart
+        [0, 0, 0, 6168, 9252, 9156, 8196, 4104, 2064, 1056, 576, 384, 0, 0, 0, 0], // MediumHeart
+        [0, 0, 0, 0, 3120, 4680, 4488, 4104, 2064, 1056, 576, 384, 0, 0, 0, 0], // SmallHeart
+        [0, 0, 0, 0, 0, 7224, 7224, 7224, 0, 0, 0, 0, 0, 0, 0, 0], // Skull1
+        [0, 0, 0, 0, 0, 0, 0, 0, 49155, 57351, 14364, 3696, 960, 3696, 57351, 49155], // Skull2
+        [0, 0, 128, 192, 192, 960, 960, 960, 960, 960, 960, 192, 192, 128, 0, 0], // ArrowRight
+        [0, 0, 256, 768, 768, 960, 960, 960, 960, 960, 960, 768, 768, 256, 0, 0], // ArrowLeft
+        [384, 384, 0, 0, 0, 0, 0, 49155, 49155, 0, 0, 0, 0, 0, 384, 384], // Sun
+        [0, 6, 14, 28, 56, 112, 32, 0, 0, 1024, 3584, 7168, 14336, 28672, 24576, 0], // Cross
+        [0, 0, 3, 6, 140, 1016, 3520, 6592, 12736, 448, 0, 0, 0, 0, 0, 0], // DancerRight
+        [0, 0, 49155, 24582, 12684, 8184, 960, 960, 960, 960, 0, 0, 0, 0, 0, 0], // DancerCenter
+        [0, 1024, 50176, 24576, 12544, 8128, 944, 920, 908, 896, 0, 0, 0, 0, 0, 0], // DancerLeft
+        [0, 2046, 2046, 2046, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // MusicNote
+        [0, 0, 0, 6144, 3072, 1536, 768, 384, 192, 96, 48, 24, 8, 0, 0, 0], // Forbidden
+        [0, 0, 0, 0, 0, 0, 8184, 16380, 2016, 2016, 0, 0, 0, 0, 0, 0], // ArrowUp
+        [0, 0, 0, 0, 0, 0, 2016, 2016, 16380, 8184, 0, 0, 0, 0, 0, 0], // ArrowDown
+        [0, 0, 0, 0, 0, 0, 0, 0, 49152, 57344, 28672, 14336, 6144, 2048, 0, 0], // Check
+        [384, 384, 576, 576, 1056, 63519, 16386, 8196, 4104, 4104, 9156, 9252, 22554, 24582, 0, 0], // Star
+        [124, 136, 272, 544, 1088, 2176, 4216, 15888, 288, 576, 1152, 0, 0, 0, 0, 0], // Lightning
+        [384, 960, 2016, 4080, 8184, 16380, 32766, 65535, 0, 0, 0, 0, 0, 0, 0, 0], // House
+        [0, 0, 0, 0, 0, 6168, 7224, 1056, 1056, 6168, 0, 0, 0, 0, 0, 0], // Ghost
+        [0, 0, 0, 0, 0, 3696, 3696, 3696, 0, 0, 0, 0, 0, 0, 0, 0], // Robot
+        [0, 0, 0, 0, 0, 0, 0, 6168, 6168, 0, 0, 0, 0, 0, 0, 0], // Cat
+        [0, 0, 0, 0, 384, 960, 384, 0, 0, 0, 0, 0, 0, 0, 0, 0], // Rocket
+        [0, 0, 16, 56, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // Moon
+        [0, 1632, 3696, 3696, 20082, 52851, 52851, 52851, 0, 0, 0, 0, 0, 0, 0, 0], // Umbrella
+        [384, 0, 0, 512, 0, 0, 64, 1024, 0, 16, 0, 2176, 0, 0, 0, 0], // Tree
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 384, 384, 0], // Question
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 960, 960, 0], // Exclamation
+    ];
+
+    /** Pixels in color 3. */
+    const iconColor3: number[][] = [
+        [0, 0, 0, 0, 0, 0, 0, 0, 8184, 8184, 4080, 960, 0, 0, 0, 0], // LaughingSmiley
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 4104, 2064, 2016, 0, 0, 0, 0], // SmilingSmiley
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4080, 0, 0, 0, 0, 0], // FlatSmiley
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 960, 3120, 0, 0, 0, 0], // WorriedSmiley
+        [0, 0, 0, 0, 0, 0, 0, 0, 2064, 0, 960, 1056, 2064, 0, 0, 0], // SadSmiley
+        [0, 0, 0, 12288, 8192, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // BigHeart
+        [0, 0, 0, 0, 0, 3072, 2048, 0, 0, 0, 0, 0, 0, 0, 0, 0], // MediumHeart
+        [0, 0, 0, 0, 0, 0, 1536, 1024, 0, 0, 0, 0, 0, 0, 0, 0], // SmallHeart
+        [0, 0, 0, 0, 0, 0, 0, 0, 384, 0, 0, 0, 4080, 4080, 4080, 0], // Skull1
+        [0, 0, 0, 3120, 3120, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // Skull2
+        [0, 0, 0, 0, 32, 32, 56, 60, 60, 56, 32, 32, 0, 0, 0, 0], // ArrowRight
+        [0, 0, 0, 0, 1024, 1024, 7168, 15360, 15360, 7168, 1024, 1024, 0, 0, 0, 0], // ArrowLeft
+        [0, 0, 8196, 4104, 0, 0, 0, 0, 0, 0, 0, 0, 4104, 8196, 0, 0], // Sun
+        [0, 0, 0, 0, 0, 0, 960, 960, 960, 960, 0, 0, 0, 0, 0, 0], // Cross
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 864, 1584, 3096, 3084, 6150, 14343], // DancerRight
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1632, 3120, 3120, 3120, 3120, 15420], // DancerCenter
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1728, 3168, 6192, 12336, 24600, 57372], // DancerLeft
+        [0, 0, 0, 0, 1542, 1542, 1542, 1542, 1542, 1542, 1542, 0, 0, 0, 0, 0], // MusicNote
+        [0, 0, 2016, 2040, 5112, 14844, 15612, 15996, 16188, 16284, 16332, 8160, 8176, 2016, 0, 0], // Forbidden
+        [0, 0, 384, 960, 960, 4080, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // ArrowUp
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4080, 960, 960, 384, 0, 0], // ArrowDown
+        [0, 0, 3, 7, 14, 12, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0], // Check
+        [0, 0, 0, 0, 0, 0, 960, 960, 960, 960, 0, 0, 0, 0, 0, 0], // Star
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1792, 3584, 3072, 6144, 4096], // Lightning
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 6168, 6168, 0, 960, 960, 960, 960], // House
+        [0, 0, 0, 0, 0, 0, 0, 6168, 6168, 0, 0, 0, 0, 0, 0, 0], // Ghost
+        [384, 384, 960, 0, 0, 0, 0, 0, 0, 2016, 0, 0, 0, 0, 0, 0], // Robot
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 384, 24966, 0, 960, 0, 0], // Cat
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14364, 12300, 8196, 576, 384, 384], // Rocket
+        [4, 128, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], // Moon
+        [0, 0, 0, 0, 0, 0, 0, 0, 384, 384, 384, 384, 384, 3456, 3968, 1792], // Umbrella
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 960, 960, 960], // Tree
+        [0, 0, 0, 0, 0, 0, 0, 112, 224, 448, 384, 384, 0, 0, 0, 0], // Question
+        [0, 0, 0, 0, 0, 0, 960, 960, 960, 960, 384, 0, 0, 0, 0, 0], // Exclamation
+    ];
+
+
     
 
     /** 6x8 glyphs for the printable ASCII characters, 8 bytes each (the highest bit is the leftmost pixel). */
@@ -496,6 +574,46 @@ namespace informatiktheater {
             this.drawBitmap(icons[icon], 0, ICON_SIZE, ICON_SIZE, color, ICON_FIRST_BIT);
             this.strip.show();
         }
+
+  export enum MatrixLayout {
+        //% block="zigzag"
+        //% block.loc.de="Schlangenlinie"
+        Zigzag,
+        //% block="progressive"
+        //% block.loc.de="zeilenweise"
+        Progressive
+    }       
+        /**
+     * Shows a 16x16 icon in three colors.
+     */
+    //% blockId=icon_three_colors
+    //% block="show icon %icon on %strip|color 1 %color1|color 2 %color2|color 3 %color3|wiring %layout"
+    //% block.loc.de="zeige Icon %icon auf %strip|Farbe 1 %color1|Farbe 2 %color2|Farbe 3 %color3|Verdrahtung %layout"
+    //% strip.shadow=variables_get strip.defl=strip
+    //% color1.shadow=neopixel_colors
+    //% color2.shadow=neopixel_colors
+    //% color3.shadow=neopixel_colors
+    //% icon.fieldEditor="gridpicker" icon.fieldOptions.columns=3
+    //% inlineInputMode=external
+    export function showThreeColorIcon(strip: neopixel.Strip, icon: Icon, color1: number, color2: number, color3: number, layout: MatrixLayout): void {
+        strip.clear();
+        for (let y = 0; y < ICON_SIZE; y++) {
+            for (let x = 0; x < ICON_SIZE; x++) {
+                const bit = ICON_FIRST_BIT >> x;
+                let color = 0;
+                if (iconColor3[icon][y] & bit) color = color3;
+                else if (iconColor2[icon][y] & bit) color = color2;
+                else if (icons[icon][y] & bit) color = color1;
+                else continue;
+
+                // In zigzag matrices every second row runs backwards.
+                const column = (layout == MatrixLayout.Zigzag && y % 2 == 1) ? ICON_SIZE - 1 - x : x;
+                strip.setPixelColor(y * ICON_SIZE + column, color);
+            }
+        }
+        strip.show();
+    }
+
 
         /**
          * Sets all LEDs from a list of rows and shows the result.
