@@ -1,0 +1,16 @@
+{
+    "{id:group}Battery": "Batterie",
+    "{id:group}Colors": "Farben",
+    "{id:group}Control": "Steuerung",
+    "{id:group}Features": "Funktionen",
+    "{id:group}Motors": "Motoren",
+    "{id:group}Push-button": "Taster",
+    "{id:group}Rotary encoder": "Drehknopf",
+    "{id:group}Servos": "Servomotoren",
+    "{id:group}Setup": "Einrichtung",
+    "{id:group}Ultrasonic": "Ultraschall",
+    "{id:subcategory}Input": "Eingabe",
+    "{id:subcategory}Matrix": "Matrix",
+    "{id:subcategory}Motors": "Motoren",
+    "{id:subcategory}Strip": "Stripe"
+}
