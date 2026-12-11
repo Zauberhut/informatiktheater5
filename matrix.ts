@@ -29,6 +29,17 @@ namespace informatiktheater {
         P16 = DigitalPin.P16
     }
 
+    
+  export enum MatrixLayout {
+        //% block="zigzag"
+        //% block.loc.de="Schlangenlinie"
+        Zigzag,
+        //% block="progressive"
+        //% block.loc.de="zeilenweise"
+        Progressive
+    } 
+
+    
     /** Pre-defined 16x16 pictures. */
     export enum Icon {
         //% block="laughing smiley"
@@ -67,14 +78,14 @@ namespace informatiktheater {
         //% block="arrow left"
         //% block.loc.de="Pfeil links"
         ArrowLeft,
-        //% block="arrow up"
-        //% block.loc.de="Pfeil hoch"
+        //% block="sun"
+        //% block.loc.de="Sonne"
         ArrowUp,
         //% block="arrow down"
         //% block.loc.de="Pfeil runter"
         ArrowDown,
-        //% block="sun"
-        //% block.loc.de="Sonne"
+        //% block="check mark"
+        //% block.loc.de="Haken"
         Sun,
         //% block="cross"
         //% block.loc.de="X"
@@ -94,8 +105,14 @@ namespace informatiktheater {
         //% block="forbidden"
         //% block.loc.de="Verboten"
         Forbidden,
-        //% block="check mark"
-        //% block.loc.de="Haken"
+        //% block="arrow up"
+        //% block.loc.de="Pfeil hoch"
+     
+
+
+
+
+
         Check,
         //% block="star"
         //% block.loc.de="Stern"
@@ -168,6 +185,8 @@ namespace informatiktheater {
         [896, 1984, 51136, 25472, 12544, 8128, 944, 920, 908, 896, 1728, 3168, 6192, 12336, 24600, 57372], // DancerLeft
         [0, 2046, 2046, 2046, 1542, 1542, 1542, 1542, 1542, 1542, 1542, 15934, 32382, 32382, 15420, 0], // MusicNote
         [2016, 8184, 14364, 30726, 27654, 50691, 49923, 49539, 49347, 49251, 49203, 24606, 24590, 14364, 8184, 2016], // Forbidden
+
+
         [0, 0, 3, 7, 14, 28, 56, 112, 49376, 57792, 29568, 16128, 7680, 3072, 0, 0], // Check
         [384, 384, 960, 960, 2016, 65535, 32766, 16380, 8184, 8184, 16380, 15420, 30750, 24582, 0, 0], // Star
         [124, 248, 496, 992, 1984, 3968, 8184, 16368, 480, 960, 1920, 1792, 3584, 3072, 6144, 4096], // Lightning
@@ -183,7 +202,8 @@ namespace informatiktheater {
         [0, 960, 960, 960, 960, 960, 960, 960, 960, 960, 384, 0, 0, 960, 960, 0], // Exclamation
     ];
 
-    /** Pixels in color 2, same format as "icons". */
+
+/** Pixels in color 2, same format as "icons". */
     const iconColor2: number[][] = [
         [0, 0, 0, 0, 3120, 4680, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], // LaughingSmiley
         [0, 0, 0, 0, 3120, 3120, 3120, 0, 0, 0, 0, 0, 0, 0, 0, 0], // SmilingSmiley
@@ -258,6 +278,9 @@ namespace informatiktheater {
         [0, 0, 0, 0, 0, 0, 0, 112, 224, 448, 384, 384, 0, 0, 0, 0], // Question
         [0, 0, 0, 0, 0, 0, 960, 960, 960, 960, 384, 0, 0, 0, 0, 0], // Exclamation
     ];
+
+
+    
 
     /** 6x8 glyphs for the printable ASCII characters, 8 bytes each (the highest bit is the leftmost pixel). */
     const font = hex`
@@ -569,28 +592,38 @@ namespace informatiktheater {
             this.strip.show();
         }
 
+
         /**
-         * Shows a pre-defined picture in three colors. It needs a 16x16 matrix and is ignored by other matrices.
-         * @param icon the picture, eg: Icon.Rocket
-         * @param color1 the first color, eg: NamedColor.White
-         * @param color2 the second color, eg: NamedColor.Cyan
-         * @param color3 the third color, eg: NamedColor.Red
-         */
-        //% blockId=informatiktheater_matrixDrawIcon3
-        //% block="%matrix icon 16x16: %icon|color 1: %color1|color 2: %color2|color 3: %color3"
-        //% block.loc.de="%matrix Icon 16x16: %icon|Farbe 1: %color1|Farbe 2: %color2|Farbe 3: %color3"
-        //% color1.shadow=informatiktheater_namedColor
-        //% color2.shadow=informatiktheater_namedColor
-        //% color3.shadow=informatiktheater_namedColor
-        //% subcategory="Matrix" group="Features"
-        //% help=github:informatiktheater/docs/matrix
-        drawIcon3(icon: Icon, color1: number, color2: number, color3: number): void {
-            if (this.width != ICON_SIZE || this.height != ICON_SIZE) return;
-            this.drawBitmap(icons[icon], 0, ICON_SIZE, ICON_SIZE, color1, ICON_FIRST_BIT);
-            this.drawBitmap(iconColor2[icon], 0, ICON_SIZE, ICON_SIZE, color2, ICON_FIRST_BIT);
-            this.drawBitmap(iconColor3[icon], 0, ICON_SIZE, ICON_SIZE, color3, ICON_FIRST_BIT);
-            this.strip.show();
+     * Shows a 16x16 icon in three colors.
+     */
+    //% blockId=icon_three_colors
+    //% block="show icon %icon on %strip|color 1 %color1|color 2 %color2|color 3 %color3|wiring %layout"
+    //% block.loc.de="zeige Icon %icon auf %strip|Farbe 1 %color1|Farbe 2 %color2|Farbe 3 %color3|Verdrahtung %layout"
+    //% strip.shadow=variables_get strip.defl=strip
+    //% color1.shadow=neopixel_colors
+    //% color2.shadow=neopixel_colors
+    //% color3.shadow=neopixel_colors
+    //% icon.fieldEditor="gridpicker" icon.fieldOptions.columns=3
+    //% inlineInputMode=external
+    export function showThreeColorIcon(strip: neopixel.Strip, icon: Icon, color1: number, color2: number, color3: number, layout: MatrixLayout): void {
+        strip.clear();
+        for (let y = 0; y < ICON_SIZE; y++) {
+            for (let x = 0; x < ICON_SIZE; x++) {
+                const bit = ICON_FIRST_BIT >> x;
+                let color = 0;
+                if (iconColor3[icon][y] & bit) color = color3;
+                else if (iconColor2[icon][y] & bit) color = color2;
+                else if (icons[icon][y] & bit) color = color1;
+                else continue;
+
+                // In zigzag matrices every second row runs backwards.
+                const column = (layout == MatrixLayout.Zigzag && y % 2 == 1) ? ICON_SIZE - 1 - x : x;
+                strip.setPixelColor(y * ICON_SIZE + column, color);
+            }
         }
+        strip.show();
+    }
+
 
         /**
          * Sets all LEDs from a list of rows and shows the result.
