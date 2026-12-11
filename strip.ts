@@ -46,13 +46,13 @@ namespace informatiktheater {
     /**
      * Creates a NeoPixel strip.
      * @param pin the connector of the strip, eg: StripPin.P2
-     * @param numLeds number of LEDs in the strip, eg: 24
+     * @param numLeds number of LEDs in the strip, eg: 60
      * @param powerSource where the strip is powered from, eg: PowerSource.Internal
      */
     //% blockId=informatiktheater_createStrip
     //% block="NeoPixel strip at pin %pin|with %numLeds LEDs|power source %powerSource"
     //% block.loc.de="NeoPixels an Pin %pin|mit %numLeds Pixeln|Spannungsquelle %powerSource"
-    //% numLeds.defl=24 numLeds.min=1 numLeds.max=1024
+    //% numLeds.defl=60 numLeds.min=1 numLeds.max=1024
     //% powerSource.defl=PowerSource.Internal
     //% blockSetVariable=strip
     //% parts="neopixel"
