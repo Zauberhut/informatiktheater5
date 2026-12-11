@@ -94,8 +94,8 @@ namespace informatiktheater {
          * @param color the color, eg: NamedColor.Red
          */
         //% blockId=informatiktheater_stripShowColor
-        //% block="%strip|show color %color=informatiktheater_namedColor"
-        //% block.loc.de="%strip|zeige Farbe %color=informatiktheater_namedColor"
+        //% block="%strip|show all Neopixel color %color=informatiktheater_namedColor"
+        //% block.loc.de="%strip|setze alle Neopixeln auf %color=informatiktheater_namedColor"
         //% strip.defl=strip
         //% parts="neopixel"
         //% subcategory="Strip" group="Control" weight=50
@@ -147,7 +147,7 @@ namespace informatiktheater {
          */
         //% blockId=informatiktheater_stripSetPixels
         //% block="%strip|set color of NeoPixel %start|to %color=informatiktheater_namedColor|amount %count"
-        //% block.loc.de="%strip|setze Farbe von Neopixel %start|auf %color=informatiktheater_namedColor|Anzahl %count"
+        //% block.loc.de="%strip|setze Farbe von Neopixel an der Stelle %start|auf %color=informatiktheater_namedColor|Anzahl folgende %count"
         //% strip.defl=strip
         //% start.defl=0 start.min=0 start.max=1023
         //% count.defl=1 count.min=1 count.max=1024
