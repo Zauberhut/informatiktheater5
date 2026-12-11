@@ -29,6 +29,17 @@ namespace informatiktheater {
         P16 = DigitalPin.P16
     }
 
+    
+  export enum MatrixLayout {
+        //% block="zigzag"
+        //% block.loc.de="Schlangenlinie"
+        Zigzag,
+        //% block="progressive"
+        //% block.loc.de="zeilenweise"
+        Progressive
+    } 
+
+    
     /** Pre-defined 16x16 pictures. */
     export enum Icon {
         //% block="laughing smiley"
@@ -575,14 +586,7 @@ namespace informatiktheater {
             this.strip.show();
         }
 
-  export enum MatrixLayout {
-        //% block="zigzag"
-        //% block.loc.de="Schlangenlinie"
-        Zigzag,
-        //% block="progressive"
-        //% block.loc.de="zeilenweise"
-        Progressive
-    }       
+
         /**
      * Shows a 16x16 icon in three colors.
      */
