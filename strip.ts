@@ -111,6 +111,33 @@ namespace informatiktheater {
         }
 
         /**
+         * Shows a pattern of two colors that repeats along the strip.
+         * @param count1 number of LEDs in the first color, eg: 3
+         * @param color1 the first color, eg: NamedColor.Red
+         * @param count2 number of LEDs in the second color, eg: 2
+         * @param color2 the second color, eg: NamedColor.Blue
+         */
+        //% blockId=informatiktheater_stripShowPattern
+        //% block="%strip|show pattern: %count1 pixels %color1=informatiktheater_namedColor|then %count2 pixels %color2=informatiktheater_namedColor"
+        //% block.loc.de="%strip|zeige Muster: %count1 Pixel %color1=informatiktheater_namedColor|dann %count2 Pixel %color2=informatiktheater_namedColor"
+        //% strip.defl=strip
+        //% count1.defl=3 count1.min=1 count1.max=1024
+        //% count2.defl=2 count2.min=1 count2.max=1024
+        //% inlineInputMode=inline
+        //% parts="neopixel"
+        //% subcategory="Strip" group="Control" weight=47
+        //% help=github:informatiktheater/docs/strip
+        showPattern(count1: number, color1: number, count2: number, color2: number): void {
+            const first = Math.max(1, Math.round(count1));
+            const second = Math.max(1, Math.round(count2));
+            const period = first + second;
+            for (let i = 0; i < this.numLeds; i++) {
+                this.setPixelColor(i, i % period < first ? color1 : color2);
+            }
+            this.show();
+        }
+
+        /**
          * Shows a rainbow on the strip.
          * @param startHue first position on the color wheel from 0 to 255, eg: 1
          * @param endHue last position on the color wheel from 0 to 255, eg: 255
